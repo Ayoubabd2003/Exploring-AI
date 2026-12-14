@@ -1,0 +1,12 @@
+{
+  "name": "jdo-ai-study-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Study Coach prototype for JDO Academy",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
